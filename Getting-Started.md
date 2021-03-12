@@ -29,3 +29,6 @@ Hopefully, the output should have looked like,
 > Hello World!
 > 
 and like that, you have used TLCS! Please note that the `Creating new dotnet instance...` will only appear on first time setup, or running the first time after clearing `%tmp%`.
+
+# Now you're ready to go!
+It's now time that you explore the wiki further, to find out what else TLCS can do. If you ever need a "cheat sheet", type `tlcs -h` or `tlcs help` for more information.
