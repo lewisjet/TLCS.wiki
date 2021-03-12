@@ -4,3 +4,4 @@ TLCS is a command line utility, which makes using top level C# a whole lot easie
 ## Contents
 - [Introduction to top level C#](https://github.com/lewisjet/TLCS/wiki/Introduction-to-top-level-C%23)
 - [Getting Started](https://github.com/lewisjet/TLCS/wiki/Getting-Started)
+- [Single Liners](https://github.com/lewisjet/TLCS/wiki/Single-Liners)
