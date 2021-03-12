@@ -4,6 +4,7 @@ The packages for TLCS are exclusively `.zip` files. This means that you will nee
 - Secondly, unzip the folder in your desired location. If your antivirus flags the program, remember to whitelist the file/folder.
 - Next, type into your search bar, `environment variables`, and select the `edit your system environment variables` application. You **will** need inflated privileges to do this.
 - From there, press the `environment variables...` button on the new window, and then proceed to click on `Edit...`, after clicking on your users `Path` variable.
+
  ![](https://lewisjet.github.io/TLCS/example_environment_variables.png)
 
 - On the Path Variable screen, press `new`, and paste in the path to the folder where you put TLCS (e.g. `D:\Users\lewis\Desktop\CMD Tools\TLCS`).
